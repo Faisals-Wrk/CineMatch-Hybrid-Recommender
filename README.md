@@ -1,4 +1,3 @@
-# CineMatch-Hybrid-Recommender
 # CineMatch: Hybrid Movie Recommendation Engine 🎬
 
 ![App Screenshot](<img width="890" height="592" alt="screenshot" src="https://github.com/user-attachments/assets/03ba040a-010b-404e-ba6a-d6c3a4464ab3" />)
