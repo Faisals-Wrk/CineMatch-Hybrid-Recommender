@@ -1,6 +1,6 @@
 # CineMatch: Hybrid Movie Recommendation Engine 🎬
 
-![App Screenshot](./screenshot.png)
+![App Screenshot](./screenshot.PNG)
 
 ## Project Overview
 CineMatch is a full-stack machine learning web application that provides personalized movie recommendations. Unlike simple recommenders, CineMatch utilizes a **Hybrid Architecture** combining two distinct algorithms to solve the "Cold Start" and "User Preference" problems simultaneously.
